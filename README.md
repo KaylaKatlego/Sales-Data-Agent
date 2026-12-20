@@ -16,6 +16,7 @@ The agent was tested with ten business questions covering sales, category perfor
 
 When asked which category performed best, Genie used sales value. The response illustrates why the ranking metric matters when categories sell different quantities at different prices.
 
+
 ## Project files
 
 - [Word report](Leroala_K_Retail_Sales_Data_Agent_Report.docx) — setup evidence, agent responses, validation and findings.
